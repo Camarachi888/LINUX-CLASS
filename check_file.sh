@@ -5,4 +5,9 @@ if [ ! -n "$filename" ]; then
 	exit 1
 fi 
 echo "You entered: $filename"
+if [ -f "$filename" ]; then
+	echo "$filename exists"
+else
+	echo "$filename not found"
+fi
 
