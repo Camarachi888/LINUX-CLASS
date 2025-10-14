@@ -5,3 +5,4 @@ if [ $# -gt 0 ]; then
 else 
 	read -p "Please enter your name: " name
 fi	
+echo "Welcome to the LINUX Research lab, $name!"
