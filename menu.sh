@@ -1,4 +1,5 @@
 #!/bin/bash
+while true; do
 echo -e "\nPick a menu option:
 	1) Show current date
 	2) Show current directory
@@ -12,6 +13,8 @@ case $ANSWER in
 		;;
 	3) echo -e "Logged-in users: \n$(who)"
 		;;
-	4) exit 0
+	4) echo "Exiting menu..."; exit 0
 		;;
+	*) echo "Invalid option. Try again"
 esac
+done
