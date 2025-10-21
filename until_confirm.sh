@@ -1,5 +1,5 @@
 #!/bin/bash
-unitl [ "$ANSWER" = "YES" ]
+unitl [ "$ANSWER" = "YES" || "$ANSWER" = "yes" || "$ANSWER" = "Yes" ]
 do 
 	echo "Type 'YES' to continue: "
 	read ANSWER
